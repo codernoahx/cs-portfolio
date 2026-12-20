@@ -24,3 +24,14 @@ class Solution(object):
 obj = Solution()
 result = obj.twoSum([2, 7, 11, 15], 9)
 print(result)
+
+# Attempt 2
+# class Solution:
+#     def twoSum(self, nums: list[int], target: int) -> list[int]:
+#         hash_map = {}
+#         for i, num in enumerate(nums):
+#             diff = target - num
+#             if diff in hash_map:
+#                 return [hash_map[diff], i]
+#             hash_map[num] = i
+#         return []
