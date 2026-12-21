@@ -1,6 +1,7 @@
 from typing import List
 
 
+# Attempt #1
 class Solution:
     def removeElement(self, nums: List[int], val: int) -> int:
         # We set l and r to 0 because we need to ensure elements from 0 to k doesn't contain val
@@ -17,6 +18,18 @@ class Solution:
         # We return l since it includes how many times we shifted our l pointer and since it's 0 indexed we kept our pointer
         # 1 value ahead, which gives us the correct unique k elements
         return l
+
+
+# Attempt #2
+# class Solution:
+#     def removeElement(self, nums: list[int], val: int) -> int:
+#         l, r = 0, 0
+#         while r < len(nums):
+#             if nums[r] != val:
+#                 nums[r] = nums[l]
+#                 l += 1
+#             r += 1
+#         return l
 
 
 def main():
